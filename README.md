@@ -8,7 +8,7 @@ cosmology and machine learning at UFES and the Flatiron Institute.
 
 - **Now:** AI Developer Specialist at BemAgro, building the satellite weed-mapping pipeline that serves 1,100+ farms.
 - **Before:** AI Specialist at Turing (multi-agent LLM systems, RAG) and Project Leader / Senior Data Engineer at Samsung R&D Institute Brazil (Galaxy Watch fitness metrics; co-inventor of a patent application).
-- **Research:** strong gravitational lensing (a compilation of 30,000+ systems), neural emulators for N-body simulations, CMB isotropy.
+- **Research:** strong gravitational lensing, neural emulators for N-body simulations, CMB isotropy.
 
 My CV is on [my website](https://oliveirara.github.io/cv/), with a [resume in PDF](https://oliveirara.github.io/cv/CV.pdf)
 and a separate page for [research and publications](https://oliveirara.github.io/cv/research/).
