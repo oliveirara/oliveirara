@@ -2,11 +2,11 @@
 
 AI and software engineer with a Ph.D. in Astrophysics, based in Maringá, Brazil.
 
-I build production data and AI systems: satellite-imagery ML pipelines, multi-agent LLM systems,
+I build data and AI systems that run in production: satellite-imagery ML pipelines, multi-agent LLM systems,
 and data platforms on AWS, OCI, Azure and GCP. Before moving to industry I did research in
 cosmology and machine learning at UFES and the Flatiron Institute.
 
-- **Now:** AI Developer Specialist at BemAgro, building the satellite weed-mapping pipeline that serves 1,100+ farms.
+- **Now:** AI Specialist at BemAgro, building the satellite weed-mapping pipeline that serves 1,100+ farms.
 - **Before:** AI Specialist at Turing (multi-agent LLM systems, RAG) and Project Leader / Senior Data Engineer at Samsung R&D Institute Brazil (Galaxy Watch fitness metrics; co-inventor of a patent application).
 - **Research:** strong gravitational lensing, neural emulators for N-body simulations, CMB isotropy.
 
